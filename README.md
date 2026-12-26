@@ -54,7 +54,13 @@ python3 verify234.py                    # brute force to 10^6
 `verify234.py` recounts directly from the definition at $10^6$,
 spot-checks threshold boundaries at 50-digit precision, and includes
 a negative control. The second full run is logged in
-`gaps234_1e11_seg18.log` and must agree exactly.
+`gaps234_1e11_seg18.log` and must agree exactly. Follow-up 2026-12-26
+(FOLLOWUP.md): a second, separately written program `gaps234_alt.c`
+(bit-packed segments, difference-array counting, independently
+regenerated 60-digit threshold table) was run over the full $10^{11}$
+range; `compare_alt.py` and `check_thresholds.py` confirm exact
+agreement on all decade/final counts, the gap histogram, and all
+24,000 threshold entries.
 
 ## Novelty search (2026-12-24, search-limited)
 OEIS, Zenodo/DataCite (incl. a Dec 2026 raw-gap census to $10^{12}$),
